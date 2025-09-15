@@ -3,64 +3,63 @@ import { Link } from "react-router-dom";
 
 function Navbar() {
   return (
-    <nav class="border-bottom navbar navbar-expand-lg bg-body-tertiary">
-      <div class="container-fluid bg-light">
-        <Link to="/">
-          <img style={{ width: "17%" }} src="media/logo.svg"></img>
+    <nav className="navbar navbar-expand-lg navbar-light bg-light border-bottom">
+      <div className="container-fluid">
+        {/* Logo */}
+        <Link to="/" className="navbar-brand">
+          <img src="media/logo.svg" alt="Logo" style={{ width: "120px" }} />
         </Link>
+
+        {/* Toggler */}
         <button
-          class="navbar-toggler"
+          className="navbar-toggler"
           type="button"
           data-bs-toggle="collapse"
-          data-bs-target="#navbarSupportedContent"
-          aria-controls="navbarSupportedContent"
+          data-bs-target="#navbarNav"
+          aria-controls="navbarNav"
           aria-expanded="false"
           aria-label="Toggle navigation"
         >
-          <span class="navbar-toggler-icon"></span>
+          <span className="navbar-toggler-icon"></span>
         </button>
-        <form className="nav-link">
-          <div class="collapse navbar-collapse" id="navbarSupportedContent">
-            <ul class="navbar-nav me-auto mb-2 mb-lg-0">
-              <li class="nav-item">
-                <Link
-                  to="signup"
-                  class="nav-link ms-3 active"
-                  aria-current="page"
-                >
-                  Signup
-                </Link>
-              </li>
-              <li class="nav-item ms-3">
-                <Link to="about" class="nav-link active">
-                  About
-                </Link>
-              </li>
-              <li class="nav-item ms-3">
-                <Link to="product" class="nav-link active">
-                  Product
-                </Link>
-              </li>
-              <li class="nav-item ms-3">
-                <Link to="pricing" class="nav-link active">
-                  Pricing
-                </Link>
-              </li>
 
-              <li class="nav-item ms-3">
-                <Link to="support" class="nav-link active">
-                  Support
-                </Link>
-              </li>
+        {/* Navbar Links */}
+        <div className="collapse navbar-collapse" id="navbarNav">
+          <ul className="navbar-nav ms-auto align-items-lg-center">
+            <li className="nav-item">
+              <Link to="signup" className="nav-link">
+                Signup
+              </Link>
+            </li>
+            <li className="nav-item">
+              <Link to="about" className="nav-link">
+                About
+              </Link>
+            </li>
+            <li className="nav-item">
+              <Link to="product" className="nav-link">
+                Product
+              </Link>
+            </li>
+            <li className="nav-item">
+              <Link to="pricing" className="nav-link">
+                Pricing
+              </Link>
+            </li>
+            <li className="nav-item">
+              <Link to="support" className="nav-link">
+                Support
+              </Link>
+            </li>
 
-              <li className="nav-item ms-3 me-5 d-flex align-items-center">
-                <Link to="*" style={{ textDecoration: "none", color: "black" }}>
-                  <i className="fa-solid fa-bars"></i>
-                </Link>
-              </li>
-            </ul>
-          </div>
-        </form>
+            {/* Extra menu icon on large screens */}
+            <li className="nav-item d-lg-none mt-2">
+              <Link to="*" className="nav-link text-dark">
+                <i className="fa-solid fa-bars"></i>
+              </Link>
+            </li>
+          </ul>
+        </div>
       </div>
     </nav>
   );

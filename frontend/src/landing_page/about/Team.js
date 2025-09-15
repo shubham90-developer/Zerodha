@@ -2,48 +2,33 @@ import React from "react";
 
 function Team() {
   return (
-    <div className="container">
+    <div className="container my-5">
       <h2
-        style={{
-          color: "#424242",
-          fontSize: "32px",
-          textAlign: "center",
-          marginBottom: "2rem",
-        }}
+        className="text-center mb-5"
+        style={{ color: "#424242", fontSize: "32px" }}
       >
         People
       </h2>
 
-      <section className="row" style={{ alignItems: "center" }}>
-        <div
-          className="col mt-5 mb-5"
-          style={{
-            display: "flex",
-            flexDirection: "column",
-            alignItems: "center",
-            justifyContent: "center",
-          }}
-        >
+      <div className="row align-items-center gy-4">
+        {/* Image */}
+        <div className="col-12 col-md-4 d-flex flex-column align-items-center">
           <img
             src="media/shubham.jpg"
             alt="Portrait of Shubham Yadav"
-            style={{
-              width: "250px",
-              height: "250px",
-              borderRadius: "50%",
-              objectFit: "cover",
-              maxWidth: "100%",
-              marginBottom: "1rem",
-            }}
+            className="rounded-circle img-fluid mb-3"
+            style={{ width: "250px", height: "250px", objectFit: "cover" }}
           />
           <h3
-            style={{ color: "#424242", textAlign: "center", fontSize: "32px" }}
+            className="text-center"
+            style={{ color: "#424242", fontSize: "32px" }}
           >
             Shubham Yadav
           </h3>
         </div>
 
-        <div className="col mt-5 mb-5" style={{ padding: "1rem" }}>
+        {/* Description */}
+        <div className="col-12 col-md-8">
           <p style={{ color: "#424242", fontSize: "16px" }}>
             Hi, I'm Shubham Yadav with hands-on experience in building
             full-stack web applications using MongoDB, Express.js, React.js, and
@@ -58,7 +43,7 @@ function Team() {
             performance optimization, and continuous learning.
           </p>
         </div>
-      </section>
+      </div>
     </div>
   );
 }
